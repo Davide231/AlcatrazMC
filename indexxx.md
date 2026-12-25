@@ -1,4 +1,4 @@
-# Privacy Policy – DiscordSVR
+# Privacy Policy – 
 
 **Ultimo aggiornamento:** 25 dicembre 2026
 
