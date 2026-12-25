@@ -1,50 +1,66 @@
 # Privacy Policy – AlcatrazMC
 
-**Ultimo aggiornamento:** 25 dicembre 2026
+**Last updated: December 25, 2026**
 
-## 1. Introduzione
-DiscordSVR è un bot Discord progettato per offrire funzionalità di integrazione con server Minecraft.
+## 1. Introduction
 
-La presente informativa descrive quali dati vengono raccolti, utilizzati e conservati dal bot.
+AlcatrazMC is a Discord bot designed to provide integrations and services related to Minecraft servers.
 
-## 2. Dati raccolti
+This Privacy Policy explains how information is collected, used and stored when using AlcatrazMC.
 
-**Dati Discord**
-- ID utente Discord.
-- Username Discord.
-- Avatar Discord.
-- ID dei server Discord.
+## 2. Information Collected
 
-**Dati Minecraft**
-- Nickname Minecraft.
-- UUID Minecraft.
-- Statistiche di gioco.
-- Collegamento tra account Discord e Minecraft.
+AlcatrazMC may collect and store the following information:
 
-**Dati tecnici**
-- Informazioni necessarie al funzionamento e alla sicurezza del servizio.
+**Discord Information**
+- Discord User ID.
+- Discord Username.
+- Discord Server ID.
+- Discord Avatar, where necessary.
 
-## 3. Dati non raccolti
+**Minecraft Information**
+- Minecraft Username.
+- Minecraft UUID.
+- In-game statistics, including kills, deaths and rankings.
+- Discord and Minecraft account linking information.
 
-DiscordSVR non raccoglie:
-- Messaggi privati.
-- Contenuto dei messaggi nei canali Discord.
-- Indirizzi IP degli utenti.
+**Technical Information**
+- Technical information strictly necessary for the operation and security of the bot.
 
-## 4. Utilizzo dei dati
-I dati vengono utilizzati per fornire le funzionalità del bot, gestire le integrazioni Minecraft, visualizzare statistiche e classifiche e garantire la sicurezza del servizio.
+## 3. Information Not Collected
 
-## 5. Conservazione dei dati
-I dati vengono conservati per il tempo necessario alle finalità indicate. Gli utenti possono richiedere informazioni o la cancellazione dei propri dati contattando il gestore.
+AlcatrazMC does not collect:
+- Private Discord messages.
+- The contents of messages sent in Discord channels.
+- Users' IP addresses.
 
-## 6. Condivisione
-I dati non vengono venduti a terzi. Possono essere trattati dai fornitori tecnici necessari al funzionamento del servizio.
+## 4. How Information Is Used
 
-## 7. Sicurezza
-Vengono adottate misure ragionevoli per proteggere i dati da accessi non autorizzati.
+Collected information is used to:
+- Provide the bot's features.
+- Manage Minecraft integrations.
+- Display player statistics and rankings.
+- Link Discord and Minecraft accounts.
+- Maintain service security and functionality.
 
-## 8. Modifiche
-La presente informativa può essere aggiornata nel tempo.
+## 5. Data Retention
 
-## 9. Contatti
-Per richieste relative alla privacy, è possibile contattare il gestore attraverso il server Discord ufficiale.
+Information is retained only for as long as necessary for the purposes described in this policy.
+
+Users may request information about their stored data or request its deletion by contacting the service administrator.
+
+## 6. Data Sharing
+
+Personal information is not sold to third parties. Technical service providers may process information when necessary to operate the service.
+
+## 7. Data Security
+
+Reasonable technical and organizational measures are used to protect stored information against unauthorized access.
+
+## 8. Changes to This Policy
+
+This Privacy Policy may be updated from time to time.
+
+## 9. Contact
+
+For privacy-related questions or requests, users may contact the AlcatrazMC administrator through the official Discord server.
